@@ -1,0 +1,159 @@
+2026-02-22 04:41:55,459 - INFO - Job started
+2026-02-22 04:41:55,460 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 04:41:55,461 - INFO - Data loaded: 20 rows
+2026-02-22 04:41:55,462 - INFO - Rolling mean calculated with window=5
+2026-02-22 04:41:55,462 - INFO - Signals generated
+2026-02-22 04:41:55,462 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 04:41:55,462 - INFO - Job completed successfully in 2 ms
+2026-02-22 05:07:02,510 - INFO - Job started
+2026-02-22 05:07:02,511 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:07:02,513 - INFO - Data loaded: 20 rows
+2026-02-22 05:07:02,515 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:07:02,515 - INFO - Signals generated
+2026-02-22 05:07:02,515 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:07:02,515 - INFO - Job completed successfully in 4 ms
+2026-02-22 05:07:27,336 - INFO - Job started
+2026-02-22 05:07:27,336 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:07:27,338 - INFO - Data loaded: 20 rows
+2026-02-22 05:07:27,339 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:07:27,339 - INFO - Signals generated
+2026-02-22 05:07:27,339 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:07:27,339 - INFO - Job completed successfully in 2 ms
+2026-02-22 05:08:07,222 - INFO - Job started
+2026-02-22 05:08:07,222 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:08:07,224 - INFO - Data loaded: 20 rows
+2026-02-22 05:08:07,225 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:08:07,225 - INFO - Signals generated
+2026-02-22 05:08:07,225 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:08:07,225 - INFO - Job completed successfully in 4 ms
+2026-02-22 05:08:25,389 - INFO - Job started
+2026-02-22 05:08:25,389 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:08:25,391 - INFO - Data loaded: 20 rows
+2026-02-22 05:08:25,391 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:08:25,392 - INFO - Signals generated
+2026-02-22 05:08:25,392 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:08:25,392 - INFO - Job completed successfully in 2 ms
+2026-02-22 05:10:15,633 - INFO - Job started
+2026-02-22 05:10:15,633 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:10:15,635 - ERROR - Error occurred: Missing required columns: close
+2026-02-22 05:10:15,635 - INFO - Job failed in 2 ms
+2026-02-22 05:11:20,640 - INFO - Job started
+2026-02-22 05:11:20,640 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:11:20,640 - ERROR - Error occurred: Input CSV file not found.
+2026-02-22 05:11:20,640 - INFO - Job failed in 0 ms
+2026-02-22 05:11:42,126 - INFO - Job started
+2026-02-22 05:11:42,126 - ERROR - Error occurred: Configuration file not found.
+2026-02-22 05:11:42,126 - INFO - Job failed in 0 ms
+2026-02-22 05:12:05,361 - INFO - Job started
+2026-02-22 05:12:05,362 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:12:05,362 - ERROR - Error occurred: Input CSV file not found.
+2026-02-22 05:12:05,362 - INFO - Job failed in 0 ms
+2026-02-22 05:13:34,356 - INFO - Job started
+2026-02-22 05:13:34,356 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:13:34,357 - ERROR - Error occurred: Missing required columns: volume_usd
+2026-02-22 05:13:34,358 - INFO - Job failed in 1 ms
+2026-02-22 05:13:59,780 - INFO - Job started
+2026-02-22 05:13:59,780 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:13:59,780 - ERROR - Error occurred: Invalid CSV file format.
+2026-02-22 05:13:59,781 - INFO - Job failed in 0 ms
+2026-02-22 05:14:24,164 - INFO - Job started
+2026-02-22 05:14:24,165 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:14:24,166 - ERROR - Error occurred: Missing required columns: timestamp, open, high, low, close, volume_btc, volume_usd
+2026-02-22 05:14:24,166 - INFO - Job failed in 1 ms
+2026-02-22 05:15:30,889 - INFO - Job started
+2026-02-22 05:15:30,890 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:15:30,891 - ERROR - Error occurred: Input CSV file is empty.
+2026-02-22 05:15:30,891 - INFO - Job failed in 1 ms
+2026-02-22 05:16:44,430 - INFO - Job started
+2026-02-22 05:16:44,430 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:16:44,430 - ERROR - Error occurred: Input CSV file not found.
+2026-02-22 05:16:44,430 - INFO - Job failed in 0 ms
+2026-02-22 05:19:42,516 - INFO - Job started
+2026-02-22 05:19:42,517 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:19:42,518 - INFO - Data loaded: 20 rows
+2026-02-22 05:19:42,519 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:19:42,519 - INFO - Signals generated
+2026-02-22 05:19:42,519 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:19:42,519 - INFO - Job completed successfully in 2 ms
+2026-02-22 05:20:47,253 - INFO - Job started
+2026-02-22 05:20:47,254 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:20:47,255 - INFO - Data loaded: 20 rows
+2026-02-22 05:20:47,256 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:20:47,256 - INFO - Signals generated
+2026-02-22 05:20:47,256 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:20:47,256 - INFO - Job completed successfully in 2 ms
+2026-02-22 05:28:37,461 - INFO - Job started
+2026-02-22 05:28:37,462 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:28:37,463 - INFO - Data loaded: 20 rows
+2026-02-22 05:28:37,464 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:28:37,464 - INFO - Signals generated
+2026-02-22 05:28:37,464 - INFO - Metrics: signal_rate=0.7000, rows_processed=20
+2026-02-22 05:28:37,464 - INFO - Job completed successfully in 3 ms
+2026-02-22 05:30:14,590 - INFO - Job started
+2026-02-22 05:30:14,590 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:30:14,597 - INFO - Data loaded: 20 rows
+2026-02-22 05:30:14,598 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:30:14,598 - INFO - Signals generated
+2026-02-22 05:30:14,598 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:30:14,598 - INFO - Job completed successfully in 8 ms
+2026-02-22 05:31:07,860 - INFO - Job started
+2026-02-22 05:31:07,860 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:31:07,862 - WARNING - 1 rows have missing 'close' values. Dropping them.
+2026-02-22 05:31:07,869 - INFO - Data loaded: 19 rows
+2026-02-22 05:31:07,870 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:31:07,870 - INFO - Signals generated
+2026-02-22 05:31:07,870 - INFO - Metrics: signal_rate=0.7368, rows_processed=19
+2026-02-22 05:31:07,870 - INFO - Job completed successfully in 10 ms
+2026-02-22 05:31:38,817 - INFO - Job started
+2026-02-22 05:31:38,817 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:31:38,819 - WARNING - 1 rows have missing 'close' values. Dropping them.
+2026-02-22 05:31:38,820 - INFO - Data loaded: 19 rows
+2026-02-22 05:31:38,821 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:31:38,821 - INFO - Signals generated
+2026-02-22 05:31:38,821 - INFO - Metrics: signal_rate=0.7368, rows_processed=19
+2026-02-22 05:31:38,821 - INFO - Job completed successfully in 4 ms
+2026-02-22 05:32:01,311 - INFO - Job started
+2026-02-22 05:32:01,312 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:32:01,313 - INFO - Data loaded: 20 rows
+2026-02-22 05:32:01,314 - ERROR - Error occurred: No numeric types to aggregate
+2026-02-22 05:32:01,314 - INFO - Job failed in 2 ms
+2026-02-22 05:33:13,314 - INFO - Job started
+2026-02-22 05:33:13,314 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:33:13,320 - ERROR - Error occurred: Column 'close' must be numeric.
+2026-02-22 05:33:13,320 - INFO - Job failed in 6 ms
+2026-02-22 05:36:46,093 - INFO - Job started
+2026-02-22 05:36:46,094 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:36:46,095 - ERROR - Error occurred: 1 rows have missing 'close' values. Dropping them.
+2026-02-22 05:36:46,095 - INFO - Job failed in 2 ms
+2026-02-22 05:37:00,236 - INFO - Job started
+2026-02-22 05:37:00,237 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:37:00,239 - ERROR - Error occurred: 1 rows have missing 'close' values.
+2026-02-22 05:37:00,239 - INFO - Job failed in 2 ms
+2026-02-22 05:38:10,862 - INFO - Job started
+2026-02-22 05:38:10,863 - ERROR - Error occurred: Missing required config field: version
+2026-02-22 05:38:10,863 - INFO - Job failed in 0 ms
+2026-02-22 05:38:38,185 - INFO - Job started
+2026-02-22 05:38:38,186 - ERROR - Error occurred: while scanning a quoted scalar
+  in "config.yaml", line 3, column 10
+found unexpected end of stream
+  in "config.yaml", line 3, column 13
+2026-02-22 05:38:38,186 - INFO - Job failed in 0 ms
+2026-02-22 05:39:46,625 - INFO - Job started
+2026-02-22 05:39:46,625 - ERROR - Error occurred: Missing required config field: seed
+2026-02-22 05:39:46,625 - INFO - Job failed in 0 ms
+2026-02-22 05:42:56,923 - INFO - Job started
+2026-02-22 05:42:56,924 - ERROR - Error occurred: Invalid configuration structure.
+2026-02-22 05:42:56,924 - INFO - Job failed in 0 ms
+2026-02-22 05:43:20,147 - INFO - Job started
+2026-02-22 05:43:20,148 - ERROR - Error occurred: Invalid YAML configuration format.
+2026-02-22 05:43:20,148 - INFO - Job failed in 0 ms
+2026-02-22 05:43:36,253 - INFO - Job started
+2026-02-22 05:43:36,253 - ERROR - Error occurred: Configuration file is empty.
+2026-02-22 05:43:36,253 - INFO - Job failed in 0 ms
+2026-02-22 05:48:45,289 - INFO - Job started
+2026-02-22 05:48:45,289 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 05:48:45,291 - INFO - Data loaded: 20 rows
+2026-02-22 05:48:45,292 - INFO - Rolling mean calculated with window=5
+2026-02-22 05:48:45,292 - INFO - Signals generated
+2026-02-22 05:48:45,292 - INFO - Metrics: signal_rate=0.7500, rows_processed=20
+2026-02-22 05:48:45,292 - INFO - Job completed successfully in 3 ms
