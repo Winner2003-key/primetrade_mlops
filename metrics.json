@@ -1,8 +1,8 @@
 {
   "version": "v1",
-  "rows_processed": 20,
+  "rows_processed": 15,
   "metric": "signal_rate",
-  "value": 0.75,
+  "value": 0.6667,
   "latency_ms": 3,
   "seed": 42,
   "status": "success"
