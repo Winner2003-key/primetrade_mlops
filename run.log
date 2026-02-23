@@ -1,7 +1,8 @@
-2026-02-22 05:56:29,124 - INFO - Job started
-2026-02-22 05:56:29,124 - INFO - Config loaded: seed=42, window=5, version=v1
-2026-02-22 05:56:29,126 - INFO - Data loaded: 15 rows
-2026-02-22 05:56:29,127 - INFO - Rolling mean calculated with window=5
-2026-02-22 05:56:29,127 - INFO - Signals generated
-2026-02-22 05:56:29,127 - INFO - Metrics: signal_rate=0.6667, rows_processed=15
-2026-02-22 05:56:29,127 - INFO - Job completed successfully in 3 ms
+2026-02-23 23:14:58,511 - INFO - Job started
+2026-02-23 23:14:58,511 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-23 23:14:58,519 - WARNING - Detected single-column CSV. Attempting to clean quoted CSV format.
+2026-02-23 23:14:58,543 - INFO - Data loaded: 10000 rows
+2026-02-23 23:14:58,544 - INFO - Rolling mean calculated with window=5
+2026-02-23 23:14:58,544 - INFO - Signals generated
+2026-02-23 23:14:58,544 - INFO - Metrics: signal_rate=0.4989, rows_processed=10000
+2026-02-23 23:14:58,544 - INFO - Job completed successfully in 33 ms

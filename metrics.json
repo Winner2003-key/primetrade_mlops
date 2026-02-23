@@ -1,9 +1,9 @@
 {
   "version": "v1",
-  "rows_processed": 15,
+  "rows_processed": 10000,
   "metric": "signal_rate",
-  "value": 0.6667,
-  "latency_ms": 3,
+  "value": 0.4989,
+  "latency_ms": 33,
   "seed": 42,
   "status": "success"
 }

@@ -51,9 +51,30 @@ def load_data(input_path: str):
         df = pd.read_csv(input_path)
     except Exception:
         raise ValueError("Invalid CSV file format.")
+    
+    #  Detect single-column broken CSV
+    if len(df.columns) == 1:
+        logging.warning("Detected single-column CSV. Attempting to clean quoted CSV format.")
 
+        # Reload using manual split
+        df = pd.read_csv(input_path, header=None)
+
+        # Remove surrounding quotes
+        df[0] = df[0].str.replace('"', '', regex=False)
+
+        # Split by comma
+        df = df[0].str.split(",", expand=True)
+
+        # First row is header
+        df.columns = df.iloc[0]
+        df = df[1:]
+
+    
+    # Check if file is empty after loading
     if df.empty:
         raise ValueError("Input CSV file is empty.")
+    
+    
 
     required_columns = [
         "timestamp",
@@ -70,6 +91,11 @@ def load_data(input_path: str):
     if missing_columns:
         raise ValueError(f"Missing required columns: {', '.join(missing_columns)}")
     
+    # Convert numeric columns
+    numeric_cols = ["open", "high", "low", "close", "volume_btc", "volume_usd"]
+    for col in numeric_cols:
+        df[col] = pd.to_numeric(df[col], errors="coerce")
+    
     # Check if close column is numeric
     if not pd.api.types.is_numeric_dtype(df["close"]):
         raise ValueError("Column 'close' must be numeric.")
@@ -79,7 +105,7 @@ def load_data(input_path: str):
     missing_close = df["close"].isna().sum()
 
     if missing_close > 0:
-        raise ValueError(f"{missing_close} rows have missing 'close' values.")
+        raise ValueError(f"{missing_close} rows have missing 'close' values. Cannot compute signals without 'close' data.")
         
     
 
